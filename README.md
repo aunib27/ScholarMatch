@@ -59,8 +59,6 @@ Generation (RAG) for explainable recommendations.
 9. Configure the Gemini API key privately.
 10. Open the application through localhost.
 
-## Local Project URL
-http://localhost/scholarmatch_stable/scholarmatch/
 
 ## Testing
 Testing activities include:
